@@ -213,3 +213,66 @@
 2026-11-24 21:28:49,993 | INFO | werkzeug | 127.0.0.1 - - [24/Nov/2026 21:28:49] "GET /static/memory-game/assets/index-BOTUzbNT.css HTTP/1.1" 200 -
 2026-11-24 21:28:49,994 | INFO | werkzeug | 127.0.0.1 - - [24/Nov/2026 21:28:49] "GET /static/memory-game/assets/index-CcmYqC7R.js HTTP/1.1" 200 -
 2026-11-24 21:28:50,007 | INFO | werkzeug | 127.0.0.1 - - [24/Nov/2026 21:28:50] "GET /static/memory-game/assets/Octagon-DkVda1K4.jpeg HTTP/1.1" 200 -
+2026-11-29 14:36:19,375 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-29 14:36:19,376 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-11-29 14:36:24,307 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "[32mGET / HTTP/1.1[0m" 302 -
+2026-11-29 14:36:24,399 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "GET /login HTTP/1.1" 200 -
+2026-11-29 14:36:24,441 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:36:24,442 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:36:24,689 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:36:24,715 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:36:24,831 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:24] "[33mGET /static/favicon.ico HTTP/1.1[0m" 404 -
+2026-11-29 14:36:28,988 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:28] "GET /register HTTP/1.1" 200 -
+2026-11-29 14:36:29,006 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:29] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:36:29,012 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:29] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:36:29,028 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:29] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:36:29,041 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:29] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:36:40,616 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:40] "[31m[1mPOST /register HTTP/1.1[0m" 400 -
+2026-11-29 14:36:40,709 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:36:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-11-29 14:47:44,823 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-11-29 14:47:44,823 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-11-29 14:47:47,846 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:47] "GET / HTTP/1.1" 200 -
+2026-11-29 14:47:47,943 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:47] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:47:48,000 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:48] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:47:48,045 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:48] "GET /static/images/the_big_chop.gif HTTP/1.1" 200 -
+2026-11-29 14:47:48,097 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:48] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:47:48,098 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:48] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:47:51,913 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:51] "GET /memory-game HTTP/1.1" 200 -
+2026-11-29 14:47:51,930 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:51] "GET /static/memory-game/assets/index-CcmYqC7R.js HTTP/1.1" 200 -
+2026-11-29 14:47:51,932 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:51] "GET /static/memory-game/assets/index-BOTUzbNT.css HTTP/1.1" 200 -
+2026-11-29 14:47:51,952 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:47:51] "GET /static/memory-game/assets/Octagon-DkVda1K4.jpeg HTTP/1.1" 200 -
+2026-11-29 14:50:04,570 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:04] "GET /roster HTTP/1.1" 200 -
+2026-11-29 14:50:04,580 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:04] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:04,589 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:04] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:04,596 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:04] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:04,627 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:04] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:06,782 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "POST /roster HTTP/1.1" 200 -
+2026-11-29 14:50:06,807 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:06,817 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "[33mGET /None HTTP/1.1[0m" 404 -
+2026-11-29 14:50:06,817 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:06,884 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:06,893 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:06] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:07,153 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:07] "[33mGET /None HTTP/1.1[0m" 404 -
+2026-11-29 14:50:11,067 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:11] "GET /match-ups HTTP/1.1" 200 -
+2026-11-29 14:50:11,264 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:11] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:11,266 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:11] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:11,277 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:11] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:11,284 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:11] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:13,658 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:13] "GET /predictions HTTP/1.1" 200 -
+2026-11-29 14:50:13,698 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:13] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:13,702 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:13] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:13,704 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:13] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:13,714 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:13] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:15,327 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:15] "GET /rankings HTTP/1.1" 200 -
+2026-11-29 14:50:15,337 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:15] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:15,339 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:15] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:15,349 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:15] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:15,363 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:15] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:17,445 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "POST /rankings HTTP/1.1" 200 -
+2026-11-29 14:50:17,460 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "GET /static/styles.css HTTP/1.1" 200 -
+2026-11-29 14:50:17,466 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "GET /static/dist/output.css HTTP/1.1" 200 -
+2026-11-29 14:50:17,495 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "[33mGET /static/dist/tailwindcss HTTP/1.1[0m" 404 -
+2026-11-29 14:50:17,506 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "GET /static/images/straw_hat.jpg HTTP/1.1" 200 -
+2026-11-29 14:50:17,507 | INFO | werkzeug | 127.0.0.1 - - [29/Nov/2026 14:50:17] "[33mGET /None HTTP/1.1[0m" 404 -

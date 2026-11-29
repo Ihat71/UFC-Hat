@@ -10,7 +10,7 @@ from my_app.config import Config
 from my_app.logging_config import setup_logging
 from my_app.repositories.api_repository import ApiRepository
 from my_app.services.api_service import ApiService
-from my_app.utilities import apology, login_required
+from my_app.utilities import apology
 
 load_dotenv()
 setup_logging(Config)
@@ -55,20 +55,17 @@ def after_request(response):
 
 
 @app.route("/")
-@login_required
 def index():
     return render_template("index.html")
 
 
 @app.route("/roster", methods=["GET", "POST"])
-@login_required
 def roster():
     payload = service.roster_data(request.form if request.method == "POST" else None, request.method)
     return render_template("roster.html", **payload)
 
 
 @app.route("/fights/<sub>/", methods=["GET", "POST"])
-@login_required
 def fights(sub):
     payload = service.fights_data(sub=sub, fights_upcoming_session=session.get("fights_upcoming", []))
     if payload["session_upcoming_events"] is not None:
@@ -83,7 +80,6 @@ def fights(sub):
 
 
 @app.route("/match-ups", methods=["GET", "POST"])
-@login_required
 def match_ups():
     try:
         payload = service.matchup_data(request.form if request.method == "POST" else None)
@@ -94,7 +90,6 @@ def match_ups():
 
 
 @app.route("/predictions")
-@login_required
 def predictions():
     return render_template("predictions.html")
 
@@ -143,7 +138,6 @@ def register():
 
 
 @app.route("/search/", methods=["GET", "POST"])
-@login_required
 def search():
     query = request.args.get("query", "")
     payload = service.search_data(query)
@@ -151,7 +145,6 @@ def search():
 
 
 @app.route("/rankings", methods=["GET", "POST"])
-@login_required
 def rankings():
     action = request.form.get("action") if request.method == "POST" else None
     payload = service.rankings_data(action)
@@ -159,7 +152,6 @@ def rankings():
 
 
 @app.route("/fighter/<id>", methods=["GET", "POST"])
-@login_required
 def fighter(id):
     try:
         payload = service.fighter_data(id, request.form if request.method == "POST" else None)
@@ -171,23 +163,18 @@ def fighter(id):
 
 
 @app.route("/versus/<fight_id>/", methods=["GET", "POST"])
-@login_required
 def versus(fight_id):
     payload = service.versus_data(fight_id)
     return render_template("versus.html", **payload)
 
 @app.route("/memory-game")
-@login_required
 def memory_game():
     return render_template("memory_game.html")
 
 
 @app.route("/logout")
-@login_required
 def logout():
     session.clear()
-    return redirect("/login")
-
-
+    return redirect("/")
 
 
