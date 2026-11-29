@@ -1,6 +1,5 @@
 import random
-from flask import redirect, render_template, session
-from functools import wraps
+from flask import render_template
 import requests
 from bs4 import BeautifulSoup
 import logging
@@ -43,21 +42,6 @@ def get_fighter_pair_url(fighter_pairs, fighter_name):
 def get_random_ip(ip_list):
     '''retruns a random IP from a list of valid IPs'''
     return random.choice(ip_list)
-
-def login_required(f):
-    """
-    Decorate routes to require login.
-
-    https://flask.palletsprojects.com/en/latest/patterns/viewdecorators/
-    """
-
-    @wraps(f)
-    def decorated_function(*args, **kwargs):
-        if session.get("user_id") is None:
-            return redirect("/login")
-        return f(*args, **kwargs)
-
-    return decorated_function
 
 def apology(message, code=400):
     """Render message as an apology to user."""
@@ -515,7 +499,6 @@ def get_career_fights(fighter_id=2373):
         fight_list = sorted(fight_list, key=lambda x: datetime.strptime(x['date'], r"%b %d, %Y"), reverse=True)
 
     return fight_list
-
 
 
 
